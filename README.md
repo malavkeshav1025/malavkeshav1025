@@ -53,29 +53,30 @@
 
 ## Featured Projects
 
-### AI Automated Timetable Generator
+### 🎓 Student Sathi
 
-Automated timetable generation system using intelligent scheduling logic.
+Student support platform focused on academic and mental well-being guidance. Built using HTML, CSS, and JavaScript.
 
-### Face and Number Plate Detection
+### 🤝 HelpAdda
 
-AI/ML project for face recognition and vehicle number plate detection.
+Community-driven platform where users can share problems, needs, and support requests and connect with people willing to help.
 
-### Bakery Website
+### 📅 AI Automated Timetable Generator
 
-Responsive bakery website developed using HTML, CSS and JavaScript.
+Flask-based timetable generation system that automates scheduling and reduces timetable conflicts.
 
-### Student Management System
+### 🌦️ Weather Forecasting Application
 
-Python-based application for managing student records.
+Weather application integrated with APIs to display real-time weather information.
 
-### Weather Forecasting Application
+### 🎮 Tic Tac Toe Game
 
-Weather application using API integration.
+Python-based console game implementing game logic and user interaction.
 
-### Tic Tac Toe Game
 
-Console-based Python game with winning logic.
+
+
+
 
 ---
 
